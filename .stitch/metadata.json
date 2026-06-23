@@ -1,0 +1,38 @@
+{
+  "project": {
+    "id": "6093408983440244145",
+    "name": "projects/6093408983440244145",
+    "title": "Grow Wings Studio",
+    "visibility": "PRIVATE"
+  },
+  "designSystem": {
+    "assetId": "5291956876334657319",
+    "name": "assets/5291956876334657319",
+    "displayName": "Grow Wings Brand",
+    "theme": {
+      "colorMode": "LIGHT",
+      "headlineFont": "PLAYFAIR_DISPLAY",
+      "bodyFont": "NUNITO_SANS",
+      "roundness": "ROUND_TWELVE",
+      "primary": "#33999B",
+      "secondary": "#C96D4A",
+      "tertiary": "#885C38",
+      "neutral": "#F6F0E8",
+      "ink": "#2E2E2E"
+    }
+  },
+  "screens": [
+    {
+      "id": "9f9bbbcdaff04814ba18da8c55ae6279",
+      "name": "projects/6093408983440244145/screens/9f9bbbcdaff04814ba18da8c55ae6279",
+      "title": "Grow Wings Studio Home Page",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "13448",
+      "files": {
+        "html": ".stitch/designs/home-desktop.html",
+        "screenshot": ".stitch/designs/home-desktop.png"
+      }
+    }
+  ]
+}

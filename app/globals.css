@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f6f0e8;
+  --cream-deep: #eae3d8;
+  --charcoal: #2e2e2e;
+  --teal: #33999b;
+  --copper: #885c38;
+  --terracotta: #c96d4a;
+  --coral: #e8663c;
+  --pop: #f4c542;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Base layer behind the WebGL canvas so the particle field stays visible. */
+  background-color: var(--cream);
+  /* NOTE: do NOT set overflow-x here — on <html> it makes the document the
+     scroll container (overflow-y computes to auto) and breaks position:sticky
+     (e.g. the Sprints rail) and the smooth-scroll/parallax. The horizontal
+     guard lives on <body> below, which does not have that side effect. */
+}
+
+body {
+  background-color: transparent;
+  color: var(--charcoal);
+  overflow-x: hidden;
+  font-feature-settings: "kern";
+}
+
+/* Show only where a real (hover-capable, fine) pointer exists — used to hide
+   cursor-driven hints/affordances on touch devices. */
+@media (hover: none), (pointer: coarse) {
+  .hover-only {
+    display: none !important;
+  }
+}
+
+/* Hide the native cursor only where our custom cursor is active (desktop). */
+body[data-custom-cursor="true"],
+body[data-custom-cursor="true"] a,
+body[data-custom-cursor="true"] button {
+  cursor: none;
+}
+
+::selection {
+  background: var(--teal);
+  color: #fff;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Word wrappers used by the kinetic reveal component: each word is its own
+   clip box so words flow inline and wrap naturally while masking on reveal.
+   The padding/negative-margin pair extends the clip area below the baseline so
+   descenders (g, y, p, j) and large serif tails aren't cut, without changing
+   the visual line spacing. */
+.reveal-line {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+}
+.reveal-word {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* Subtle paper grain to keep large cream areas from feeling flat. */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grow Wings Studio | Serious Thinking, Playful Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Nunito:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        cream: "#F6F0E8",
+                        charcoal: "#2E2E2E",
+                        teal: "#33999B",
+                        copper: "#885C38",
+                        terracotta: "#C96D4A",
+                        "off-white": "#FFFFFF",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Playfair Display", "serif"],
+                        body: ["Nunito", "sans-serif"],
+                        label: ["Nunito", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #F6F0E8;
+            color: #2E2E2E;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-balanced {
+            text-wrap: balance;
+        }
+        .mask-gradient {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-teal selection:text-white">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-[#F6F0E8] dark:bg-[#2E2E2E]">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="font-headline font-['Playfair_Display'] text-2xl font-bold text-[#2E2E2E] dark:text-[#F6F0E8]">
+                Grow Wings — STUDIO
+            </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-[#33999B] font-bold border-b-2 border-[#33999B] pb-1 transition-colors duration-300" href="#">Home</a>
+<a class="text-[#2E2E2E] dark:text-[#F6F0E8] font-body font-['Nunito'] hover:text-[#33999B] transition-colors duration-300" href="#sprints">Sprints</a>
+<a class="text-[#2E2E2E] dark:text-[#F6F0E8] font-body font-['Nunito'] hover:text-[#33999B] transition-colors duration-300" href="#work">Work</a>
+<a class="text-[#2E2E2E] dark:text-[#F6F0E8] font-body font-['Nunito'] hover:text-[#33999B] transition-colors duration-300" href="#about">About</a>
+</div>
+<button class="bg-charcoal text-cream px-6 py-3 rounded-full font-bold hover:bg-teal transition-all duration-300 scale-95 active:scale-90">
+                Start Your Project
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-center items-center px-8 pt-20 overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-1/2 opacity-20 -z-10">
+
+</div>
+<div class="max-w-6xl w-full text-center space-y-12">
+<h1 class="font-headline text-7xl md:text-9xl font-black leading-tight tracking-tight">
+                Serious <span class="italic text-teal">Thinking.</span><br/>
+<span class="text-terracotta">Playful</span> Design.
+            </h1>
+<p class="max-w-2xl mx-auto text-xl md:text-2xl text-charcoal/80 leading-relaxed font-light text-balanced">
+                We are the enemy of ambiguity. We build tools, brands, and experiences for teams who value substance as much as style.
+            </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6 pt-8">
+<button class="px-10 py-5 bg-charcoal text-cream rounded-full text-lg font-bold hover:bg-teal transition-all shadow-xl hover:shadow-teal/20 active:scale-95">
+                    Start a Project
+                </button>
+<button class="px-10 py-5 border-2 border-charcoal/10 rounded-full text-lg font-bold hover:bg-charcoal hover:text-cream transition-all active:scale-95">
+                    Explore Our Work
+                </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float">
+<span class="material-symbols-outlined text-4xl text-charcoal/30">expand_more</span>
+</div>
+</section>
+<!-- Why We Exist -->
+<section class="py-32 px-8 bg-charcoal text-cream" id="about">
+<div class="max-w-4xl mx-auto text-center space-y-10">
+<span class="uppercase tracking-widest text-terracotta font-bold text-sm block">Why We Exist</span>
+<h2 class="font-headline text-4xl md:text-6xl italic leading-snug">
+                "We believe that serious thinking and playful design can coexist—and they must."
+            </h2>
+<div class="h-px w-24 bg-teal mx-auto"></div>
+<p class="text-xl md:text-2xl font-light opacity-90 leading-relaxed">
+                In a world of templated aesthetics and shallow strategies, we pursue the depth that creates lasting value. We help you find the center of your story and build outward with precision, warmth, and a dash of studio craft.
+            </p>
+</div>
+</section>
+<!-- Build Your Own Growth Engine - Sprints -->
+<section class="py-32 px-8 max-w-7xl mx-auto" id="sprints">
+<div class="flex flex-col md:flex-row gap-16">
+<!-- Sticky Nav -->
+<div class="md:w-1/4 h-fit md:sticky top-32">
+<h3 class="font-headline text-3xl mb-12">Build Your Own Growth Engine</h3>
+<nav class="flex flex-col space-y-6">
+<a class="text-xl font-bold text-teal border-l-4 border-teal pl-6" href="#brand">Brand</a>
+<a class="text-xl font-light text-charcoal/50 hover:text-teal pl-6 transition-colors" href="#website">Website</a>
+<a class="text-xl font-light text-charcoal/50 hover:text-teal pl-6 transition-colors" href="#content">Content</a>
+<a class="text-xl font-light text-charcoal/50 hover:text-teal pl-6 transition-colors" href="#growth">Growth</a>
+</nav>
+</div>
+<!-- Sprint Content -->
+<div class="md:w-3/4 space-y-24">
+<!-- Sprint Card 1 -->
+<div class="group bg-white p-12 rounded-3xl shadow-sm border border-charcoal/5 hover:border-teal/20 transition-all duration-500" id="brand">
+<div class="flex justify-between items-start mb-8">
+<span class="text-5xl font-headline italic text-terracotta/20 font-black">01</span>
+<div class="bg-teal/10 text-teal px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Brand Sprint</div>
+</div>
+<h4 class="text-4xl font-headline font-bold mb-6">Identity Systems</h4>
+<p class="text-lg text-charcoal/70 mb-8 leading-relaxed">
+                        More than a logo. We build the visual and verbal soul of your company. A comprehensive system of fonts, colors, and guidelines that makes your brand unmistakable in a crowded market.
+                    </p>
+<a class="inline-flex items-center font-bold text-teal group-hover:gap-4 transition-all gap-2" href="#">
+                        Explore Brand Sprint <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Sprint Card 2 -->
+<div class="group bg-white p-12 rounded-3xl shadow-sm border border-charcoal/5 hover:border-teal/20 transition-all duration-500" id="website">
+<div class="flex justify-between items-start mb-8">
+<span class="text-5xl font-headline italic text-terracotta/20 font-black">02</span>
+<div class="bg-teal/10 text-teal px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Digital Sprint</div>
+</div>
+<h4 class="text-4xl font-headline font-bold mb-6">High-Performance Websites</h4>
+<p class="text-lg text-charcoal/70 mb-8 leading-relaxed">
+                        Websites that work as hard as you do. We combine editorial layouts with robust technical architecture to create digital homes that convert visitors into advocates.
+                    </p>
+<a class="inline-flex items-center font-bold text-teal group-hover:gap-4 transition-all gap-2" href="#">
+                        Explore Website Sprint <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Additional sprints would follow... -->
+</div>
+</div>
+</section>
+<!-- Case Files -->
+<section class="py-32 px-8 bg-[#EAE3D8]" id="work">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-5xl md:text-6xl font-bold mb-4">Case Files</h2>
+<p class="text-charcoal/60 text-xl italic font-serif">Proof beats promises.</p>
+</div>
+<button class="hidden md:block font-bold text-teal border-b-2 border-teal pb-1">View Full Archive</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-video">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic, high-contrast photograph of a minimalist film production studio office. Soft afternoon light streams through large industrial windows, highlighting textured paper notebooks and high-end camera equipment. The color palette is warm and earthy with deep charcoal accents, reflecting a sophisticated, editorial brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6z3IidxG0u0w66YPB2j-rwcBMXBU2YMertmWSksLmrceENSjIh4ioNHcahFKRlpoDxewSz6dhnMMn1vJZS_XkVB7NqqreWjYl6bNAK-I729ndbMuUe-JSHuRtJaiccqNWDW-jIvxNfBMWeoj8reUNMLZq4yX4-zTonjAgJMXiNca59FzfSe_wD0zJRT_jJ8iBPpo6JZhJHhNRY4zzKT5guFrm183RYXrCOFO6qV0O-95E49scATQnMg6kk0z7OrtdT3rEa3no0fM"/>
+<div class="absolute inset-0 bg-charcoal/10 group-hover:bg-charcoal/0 transition-colors"></div>
+</div>
+<h5 class="text-2xl font-headline font-bold">Kathha Pictures</h5>
+<p class="text-charcoal/50 font-bold uppercase text-xs tracking-widest mt-2">Logo &amp; Branding</p>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-video">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A clean, modern website interface displayed on a premium laptop. The screen shows a sophisticated e-commerce layout for a luxury collection brand. The design uses elegant serif typography, generous cream-colored whitespace, and studio copper accents. The lighting is bright and clean, emphasizing a premium digital experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLzwGT7gPSf13-5c3lzRY4ylgZfuLJj3HT9Dxus1icyP2nOi9HozZLnboWnm4yVdvaJ_iLCycihb15WuDuUfaF2t4KjqZpvQTAW6_qrr8RFhf8rP_NCP4dqPHxAVlwY6gYs_BE6CUWJNP9wip55b72AZ4SsXMlR_6fQ6lgMfJ5qFRTPGrSseSbe8cad_U0qI_kJ_5I-youFd0PWUmalp0AZyL0SrP7NvYsjAbLGsm40g6xre8BZoktSbh10Wd1n3-xPak-WmDyNoo"/>
+<div class="absolute inset-0 bg-charcoal/10 group-hover:bg-charcoal/0 transition-colors"></div>
+</div>
+<h5 class="text-2xl font-headline font-bold">KLLCTRS</h5>
+<p class="text-charcoal/50 font-bold uppercase text-xs tracking-widest mt-2">Logo &amp; Website</p>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-video">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A macro photograph of beautifully designed health and nutrition content cards. The cards feature clean sans-serif typography, vibrant food photography, and playful illustrations. The color palette is fresh, using dusty teal and terracotta highlights. The mood is energetic, intelligent, and highly creative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE71-SmVoMoQ8k9wuBlSwkXukroeK3zjXeTishf79IuwDEgAaEBItOQzQYBvep_FTxUgVWAF3RHpk5Cm4NMgbnJMI-6TGmU6stEmjqQpCe3XLQXUJYxtDe5sFjOTj0Vbki07csLjsRw2MEO40fIVupnirgHKgJsf3iBLiV1afIKjvl8ct7FdyZqjGWcoWMUAh9OdsyxCY-swaA_AcdS9dkkJtRxDD4BHpsC7YmETkJAmKC34vNMvJS1iZmsC1AyIjeBYJ01KwhC1A"/>
+<div class="absolute inset-0 bg-charcoal/10 group-hover:bg-charcoal/0 transition-colors"></div>
+</div>
+<h5 class="text-2xl font-headline font-bold">Diet Decoded</h5>
+<p class="text-charcoal/50 font-bold uppercase text-xs tracking-widest mt-2">Content Strategy</p>
+</div>
+<!-- Card 4 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-video">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A premium brand identity showcase featuring stationery and business cards for a high-end service. The design is minimalist yet playful, with custom iconography and a sophisticated serif wordmark. The background is a soft cream texture, with the physical objects casting soft, realistic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBem57SQZ4poHLezyu9xdmOGoAncQyzpP9oHYP6smkfq82VSgYVzyi6Yi6SZcQeUT2oefxV5Gblk1RwMkP5DAoioSzUh8CVCLubEJ8qOOcqAu4LlRGe1Db5AH1i-uVXquvXTel1HiTD2ybpdAtfG0e9J9z_gLkW8CpJA_b4b_O0PKT4QrcLjKT3-U8SqYPfJc_J3avIY-jxreXC2kYw4JVHV3nqfVE77lR9-ouLjGCn_lNzjfZfF8R_uQv4Triy0OxHReoVcUwuIeQ"/>
+<div class="absolute inset-0 bg-charcoal/10 group-hover:bg-charcoal/0 transition-colors"></div>
+</div>
+<h5 class="text-2xl font-headline font-bold">Didi</h5>
+<p class="text-charcoal/50 font-bold uppercase text-xs tracking-widest mt-2">Logo &amp; Branding</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How We Work -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<span class="uppercase tracking-widest text-teal font-bold text-sm block mb-4">How We Work</span>
+<h2 class="font-headline text-5xl md:text-6xl font-black">Thoughtful. Collaborative. Practical.</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="relative p-10 bg-white rounded-2xl shadow-sm border border-charcoal/5">
+<div class="text-6xl font-headline italic text-terracotta/10 absolute -top-8 left-8">01</div>
+<h6 class="text-2xl font-headline font-bold mb-4 mt-4">Understand</h6>
+<p class="text-charcoal/70 leading-relaxed">
+                    We start with relentless curiosity. We dig into your data, your culture, and your ambitions to find the truth of your product.
+                </p>
+</div>
+<div class="relative p-10 bg-white rounded-2xl shadow-sm border border-charcoal/5">
+<div class="text-6xl font-headline italic text-terracotta/10 absolute -top-8 left-8">02</div>
+<h6 class="text-2xl font-headline font-bold mb-4 mt-4">Design</h6>
+<p class="text-charcoal/70 leading-relaxed">
+                    Where thinking becomes visual. We iterate rapidly, prototyping solutions that are as beautiful as they are functional.
+                </p>
+</div>
+<div class="relative p-10 bg-white rounded-2xl shadow-sm border border-charcoal/5">
+<div class="text-6xl font-headline italic text-terracotta/10 absolute -top-8 left-8">03</div>
+<h6 class="text-2xl font-headline font-bold mb-4 mt-4">Build</h6>
+<p class="text-charcoal/70 leading-relaxed">
+                    Practical execution. We deliver finished assets and code that integrate seamlessly into your team's workflow.
+                </p>
+</div>
+</div>
+</section>
+<!-- Founder Notes / Pull Quote -->
+<section class="py-40 bg-cream">
+<div class="max-w-3xl mx-auto px-8 text-center">
+<div class="w-12 h-12 bg-copper/10 rounded-full flex items-center justify-center mx-auto mb-10">
+<span class="material-symbols-outlined text-copper">format_quote</span>
+</div>
+<h2 class="font-headline text-5xl italic leading-tight text-charcoal">
+                "Growth isn't about doing everything; it's about doing the right things with immense care. Ideas need space to breathe."
+            </h2>
+<p class="mt-8 font-bold uppercase tracking-widest text-xs text-charcoal/40">— Founder's Note</p>
+</div>
+</section>
+<!-- Closing CTA -->
+<section class="px-8 pb-32">
+<div class="max-w-7xl mx-auto bg-charcoal rounded-[2rem] p-12 md:p-24 text-center text-cream relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+
+</div>
+<div class="relative z-10">
+<h2 class="font-headline text-5xl md:text-7xl font-bold mb-10">Let's Build Something Worth Remembering.</h2>
+<button class="bg-terracotta text-white px-12 py-6 rounded-full text-xl font-bold hover:bg-white hover:text-charcoal transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-2xl">
+                    Start Your Project
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 flex flex-col items-center text-center bg-[#2E2E2E] dark:bg-[#1A1A1A] rounded-t-xl">
+<div class="w-full max-w-7xl">
+<span class="font-headline font-['Playfair_Display'] text-3xl text-[#F6F0E8] mb-8 block">Grow Wings Studio</span>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16 text-left border-t border-cream/10 pt-16">
+<div>
+<h5 class="text-teal font-bold mb-6 text-sm uppercase tracking-widest">Navigation</h5>
+<ul class="space-y-4 font-body text-[#F6F0E8] opacity-80">
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Home</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Sprints</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Work</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">About</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-teal font-bold mb-6 text-sm uppercase tracking-widest">Capabilities</h5>
+<ul class="space-y-4 font-body text-[#F6F0E8] opacity-80">
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Branding</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Web Design</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Content</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Growth</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-teal font-bold mb-6 text-sm uppercase tracking-widest">Connect</h5>
+<ul class="space-y-4 font-body text-[#F6F0E8] opacity-80">
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Instagram</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">LinkedIn</a></li>
+<li><a class="hover:text-[#33999B] transition-opacity" href="#">Twitter</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-teal font-bold mb-6 text-sm uppercase tracking-widest">Office</h5>
+<p class="font-body text-[#F6F0E8] opacity-80 leading-relaxed">
+                        Thoughtful House,<br/>Creative Quarter,<br/>Digital Space
+                    </p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center border-t border-cream/10 pt-10">
+<p class="font-body font-['Nunito'] text-sm text-[#F6F0E8] mb-4 md:mb-0">
+                    © 2024 Grow Wings Studio. Thoughtful by design.
+                </p>
+<div class="flex space-x-8 text-sm text-[#F6F0E8] opacity-50">
+<a class="hover:opacity-100" href="#">Privacy Policy</a>
+<a class="hover:opacity-100" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal or micro-interactions
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky nav style toggle on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg', 'bg-opacity-95', 'backdrop-blur-sm');
+            } else {
+                nav.classList.remove('shadow-lg', 'bg-opacity-95', 'backdrop-blur-sm');
+            }
+        });
+    </script>
+</body></html>
